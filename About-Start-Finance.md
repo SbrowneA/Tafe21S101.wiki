@@ -1,0 +1,1 @@
+Start Finance is a UWP C# aplication developed from an already existing opensource project
