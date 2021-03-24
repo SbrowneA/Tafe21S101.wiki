@@ -3,34 +3,37 @@ Start Finance is a UWP C# aplication developed from an already existing opensour
 ## Features
 These are the features included in the application.
 
+### Dashboard 
+This is the home page, it summarises user finances such as *Accounts* *Debts* and *Assets*.
+
 ### Contact Details
-Add, Edit and Delete contacts from your personal list
+Add, Edit and Delete contacts from a personal list.
 
 ### Shopping List
-Keep track of items that need to be bought next shopping run
+Keep track of items that need to be bought next shopping run.
+Items can be added with a description price and quantity, and deleted once bought.
 
 
 ### Personal Information
-Keep track of personal details 
+Keep track of personal details such as..
 
 ### Transactions
-View Transaction listings
-
+View *Transaction* listings, and make new *Transactions* or delete them.
 New transactions can be either be an income or expense, or an internal transfer between two of the user's own accounts.
 
 ### Debts
-Keep track of debts with the *Debts* feature. *Debts* allows users to *Add a Debt* for any borrowings they may make, they then can *Pay Debts* from their accounts to reduce the amount owing.
-Debts are not considered as *Transactions* however, they do impact the account balance.
+Keep track of loans with the *Debts* feature. *Debts* allows users to *Add a Debt* for any borrowings they may make, they then can *Pay Debts* from their *Accounts* to reduce the amount owing.
+Debts are not considered as *Transactions*; however, they do impact the account balance.
 
 ### Assets
-Keep track of personal assets with *Assets*. This a simple list that 
+Keep track of personal assets with *Assets*. This a simple list that displays the name and price of each *Asset*.
 
 ### Accounts
-Keep track of account balances with the 
-Accounts are required to make a new transaction.
+Keep track of *Account* balances with the *Dashboard*
+*Accounts* are required to make a new *Transaction*.
 
 ### Wish List
-A simple list to keep track of items a User would like to get; it records the item Price and Description.
+A simple list to keep track of items a one would like to get; it records the *Wish*'s Price and Description.
 
 
 
