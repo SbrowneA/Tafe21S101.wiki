@@ -1,3 +1,5 @@
+The development team is composed of 3 members as follows
+
 |Member | Role |
 |---|---|
 | SbrowneA <br/> - Samuel| Repository Owner/Team Leader|
