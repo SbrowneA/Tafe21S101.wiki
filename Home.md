@@ -1,5 +1,6 @@
 # ITWorks - Start Finance
-## [About The App](link-here)
-## [Glossary](link-here)
-## [Member Roles](link-here)
+## [Check Out The Code](https://github.com/SbrowneA/Tafe21S101)
+## [About The App](https://github.com/SbrowneA/Tafe21S101/wiki/About-Start-Finance)
+## [Glossary Of Terms](https://github.com/SbrowneA/Tafe21S101/wiki/Glossary-of-Terms)
+## [Member Roles](https://github.com/SbrowneA/Tafe21S101/wiki/Team-Members)
 
