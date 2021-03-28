@@ -15,7 +15,8 @@ Items can be added with a description price and quantity, and deleted once bough
 
 
 ### Personal Information
-Keep track of personal details such as..
+Keep track of personal details such as First Name, Last Name, Mobile Number, Birthday, Email Address and Gender.
+A person can be added, edited or deleted.
 
 ### Transactions
 View *Transaction* listings, and make new *Transactions* or delete them.
