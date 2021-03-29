@@ -7,7 +7,7 @@ These are the features included in the application.
 This is the home page, it summarises user finances such as *Accounts* *Debts* and *Assets*.
 
 ### Contact Details
-Add, Edit and Delete contacts from a personal list.
+Add the new contact details of the customers and help them to delete and update in case of some errors while uploading it on the form.
 
 ### Shopping List
 Keep track of items that need to be bought next shopping run.
